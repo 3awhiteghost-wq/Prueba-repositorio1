@@ -2,3 +2,5 @@ Mi proyecto con Git
 fecha 02/12/25
 estudiante: Gerardo Hernandez
 Materia: Meytodologias agiles y frameworks
+
+Este es mi primer proyecto usando el control de versiones
