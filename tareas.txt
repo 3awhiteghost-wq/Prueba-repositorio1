@@ -1,0 +1,3 @@
+Tareas pendientes
+1. Aprender Github
+2. Practicar comandos Git
