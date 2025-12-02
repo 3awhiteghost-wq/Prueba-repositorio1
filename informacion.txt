@@ -1,0 +1,4 @@
+Mi proyecto con Git
+fecha 02/12/25
+estudiante: Gerardo Hernandez
+Materia: Meytodologias agiles y frameworks
